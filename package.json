@@ -1,5 +1,5 @@
 {
-    "name": "@davidkingzyb/scast",
+    "name": "@iflow-mcp/scast",
     "version": "0.1.0",
     "description": "Static Code Analysis and Visualization. Convert Code to UML and Flow Diagram and explain by AI.",
     "license": "MIT",
